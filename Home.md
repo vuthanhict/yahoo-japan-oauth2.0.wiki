@@ -68,3 +68,5 @@ Read more: [属性取得API（UserInfoAPI）](https://developer.yahoo.co.jp/ycon
 ***
 
 [With PHP](http://fow.minim.ne.jp/?p=537)
+
+[With Laravel](https://qiita.com/zaburo/items/25ebbb3d1b580a0df9f3)
